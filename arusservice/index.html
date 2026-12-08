@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ArusService: кузовной ремонт и покраска у метро «Соколиная Гора» (черновик)</title>
-<meta name="description" content="Черновик сайта автосервиса ArusService: кузовной ремонт, покраска, ТО, диагностика и ремонт. 1-я ул. Измайловского Зверинца, 8, этаж 8. Ежедневно 10:00–21:00. +7 (980) 496-99-99.">
+<title>ArusService: кузовной ремонт и покраска (черновик)</title>
+<meta name="description" content="Кузовной ремонт, покраска, ТО и диагностика у метро «Соколиная Гора». Ежедневно 10:00–21:00. +7 (980) 496-99-99.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ArusService: кузовной ремонт и покраска (черновик сайта)">
@@ -15,8 +15,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0A0A0B">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-130 -130 260 260'%3E%3Crect x='-130' y='-130' width='260' height='260' rx='56' fill='%230A0A0B'/%3E%3Cpath transform='translate(-34 0)' fill='%23C9AE74' d='M0.0,-90.0 9.3,-89.5 16.8,-112.8 33.8,-108.9 30.4,-84.7 39.0,-81.1 39.0,-81.1 47.3,-76.6 64.0,-94.3 77.7,-83.4 64.2,-63.1 70.4,-56.1 70.4,-56.1 75.8,-48.5 98.6,-57.2 106.2,-41.4 85.2,-29.0 87.7,-20.0 87.7,-20.0 89.3,-10.8 113.7,-8.7 113.7,8.7 89.3,10.8 87.7,20.0 87.7,20.0 85.2,29.0 106.2,41.4 98.6,57.2 75.8,48.5 70.4,56.1 70.4,56.1 64.2,63.1 77.7,83.4 64.0,94.3 47.3,76.6 39.0,81.1 39.0,81.1 30.4,84.7 33.8,108.9 16.8,112.8 9.3,89.5 0.0,90.0 L0.0,70.0 7.3,69.6 14.6,68.5 21.6,66.6 28.5,63.9 35.0,60.6 41.1,56.6 46.8,52.0 52.0,46.8 56.6,41.1 60.6,35.0 63.9,28.5 66.6,21.6 68.5,14.6 69.6,7.3 70.0,0.0 69.6,-7.3 68.5,-14.6 66.6,-21.6 63.9,-28.5 60.6,-35.0 56.6,-41.1 52.0,-46.8 46.8,-52.0 41.1,-56.6 35.0,-60.6 28.5,-63.9 21.6,-66.6 14.6,-68.5 7.3,-69.6 0.0,-70.0 Z'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="fonts/fonts.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AutoRepair", "name": "ArusService", "telephone": "+7 980 496-99-99", "address": {"@type": "PostalAddress", "streetAddress": "1-я ул. Измайловского Зверинца, 8, этаж 8", "addressLocality": "Москва", "addressCountry": "RU"}, "geo": {"@type": "GeoCoordinates", "latitude": 55.775267, "longitude": 37.74569}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "10:00", "closes": "21:00"}], "paymentAccepted": "Наличные, карта, перевод, СБП", "sameAs": ["https://t.me/ArusService", "https://yandex.ru/maps/org/arusservice/35863669372/"]}</script>
 <style>
+@font-face { font-family: 'Montserrat'; src: url('fonts/montserrat-wght.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Golos Text'; src: url('fonts/golos-text-cyrillic-wght-normal.woff2') format('woff2'); font-weight: 400 900; font-style: normal; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: 'Golos Text'; src: url('fonts/golos-text-latin-wght-normal.woff2') format('woff2'); font-weight: 400 900; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
 /*
   Бренд-система выведена из логотипа ArusService:
   цвета сняты пипеткой с логотипа (шампань-золото на чёрном),
@@ -34,34 +38,35 @@
   --line-dark:rgba(219,196,139,.16); --line-light:rgba(23,22,26,.12);
   --f-display:'Montserrat','Golos Text',system-ui,sans-serif;
   --f-body:'Golos Text','Montserrat',system-ui,-apple-system,'Segoe UI',sans-serif;
-  --r:20px; --r-s:14px;
+  --r:20px; --r-s:12px;
   --pad:clamp(18px,4.5vw,56px);
   --max:1240px;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--ivory);color:var(--text);font:400 17px/1.6 var(--f-body);overflow-x:hidden;--dock-h:78px;padding-bottom:var(--dock-h)}
+body{margin:0;background:var(--ivory);color:var(--text);font:400 16px/1.6 var(--f-body);overflow-x:hidden;--dock-h:78px;padding-bottom:var(--dock-h)}
 img,svg{display:block;max-width:100%}
 a{color:inherit}
 h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
 ul,ol{padding:0;list-style:none}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--gold);color:var(--black);padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:3px;border-radius:4px}
+:is(.bar,.hero,.ticker,.on-dark,.tile--dark,.phototip,.foot,.dock,.tape) :focus-visible{outline-color:var(--gold)}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--gold);color:var(--black);padding:12px 16px;border-radius:12px;font-weight:700;text-decoration:none}
 .skip:focus{top:12px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
 .ico{width:21px;height:21px;flex:none}
 .gold-text{background:var(--grad-gold);-webkit-background-clip:text;background-clip:text;color:transparent}
 
 /* мотив 1 логотипа: тонкая линия, которая проявляется слева и уходит в золото */
-.swoosh{display:block;height:2px;width:min(520px,78%);background:linear-gradient(90deg,rgba(201,174,116,0) 0%,rgba(201,174,116,.55) 45%,var(--gold-hi) 100%);border-radius:2px}
+.swoosh{display:block;height:2px;width:min(520px,78%);background:linear-gradient(90deg,rgba(201,174,116,0) 0%,rgba(201,174,116,.55) 45%,var(--gold-hi) 100%);border-radius:999px}
 /* мотив 2: разреженные строчные буквы, как «авто сервис» под логотипом */
-.eyebrow{font:300 clamp(13px,1.6vw,15px)/1.2 var(--f-display);letter-spacing:.34em;text-transform:lowercase;color:var(--gold)}
-.kicker{display:inline-flex;align-items:center;gap:12px;font:500 13px/1 var(--f-display);letter-spacing:.3em;text-transform:lowercase;color:var(--bronze)}
+.eyebrow{font:500 14px/1.2 var(--f-display);letter-spacing:.32em;text-transform:lowercase;color:var(--gold-hi);text-shadow:0 1px 10px rgba(10,10,11,.9)}
+.kicker{display:inline-flex;align-items:center;gap:12px;font:500 12px/1 var(--f-display);letter-spacing:.3em;text-transform:lowercase;color:var(--bronze)}
 .kicker::before{content:"";width:34px;height:1.5px;background:linear-gradient(90deg,rgba(201,174,116,0),currentColor)}
 .on-dark .kicker{color:var(--gold)}
 
 /* ---------- кнопки: золото только у главного действия (фон Ресторфф + 60/30/10) ---------- */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;font:700 16px/1 var(--f-display);letter-spacing:.02em;text-decoration:none;transition:transform .15s ease,filter .15s ease,background-color .15s ease,box-shadow .15s ease;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:0 24px;border-radius:999px;font:700 16px/1 var(--f-display);letter-spacing:.02em;text-decoration:none;transition:transform .15s ease,filter .15s ease,background-color .15s ease,box-shadow .15s ease;white-space:nowrap}
 .btn:active{transform:scale(.97)}
 .btn--gold{background:var(--grad-gold);color:var(--black);box-shadow:0 12px 32px -12px rgba(201,174,116,.65),inset 0 1px 0 rgba(255,255,255,.35)}
 .btn--gold:hover{filter:brightness(1.07)}
@@ -74,49 +79,55 @@ ul,ol{padding:0;list-style:none}
 .btn small{font:500 14px/1 var(--f-body);letter-spacing:0;opacity:.72}
 
 /* ---------- плашка черновика ---------- */
-.tape{background:var(--black);border-bottom:1px solid var(--line-dark);color:var(--gold);text-align:center;font:500 clamp(10.5px,2.9vw,12.5px)/1.3 var(--f-display);letter-spacing:.04em;padding:8px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tape{background:var(--black);border-bottom:1px solid var(--line-dark);color:var(--gold);text-align:center;font:500 12px/1.3 var(--f-display);letter-spacing:.04em;padding:8px 12px}
 
 /* ---------- шапка: логотип с охранным полем, телефон всегда под рукой (Фиттс) ---------- */
 .bar{position:sticky;top:0;z-index:50;background:rgba(10,10,11,.86);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);color:var(--on-dark);border-bottom:1px solid var(--line-dark)}
 .bar__in{display:flex;align-items:center;gap:24px;min-height:68px}
-.logo{display:block;flex:none;padding:6px 0}
+.logo{display:block;flex:none;padding:8px 0}
 .logo img{width:118px;height:auto}
 .nav{display:none;gap:30px;margin-left:auto;font:500 14px/1 var(--f-display);letter-spacing:.04em}
-.nav a{text-decoration:none;color:var(--on-dark-2)}
+.nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;color:var(--on-dark-2);border-bottom:1.5px solid transparent}
+.nav a[aria-current]{color:var(--gold-hi);border-bottom-color:var(--gold)}
 .nav a:hover{color:var(--gold-hi)}
-.bar__call{margin-left:auto;min-height:44px;padding:0 16px;font-size:14.5px}
+.bar__call{margin-left:auto;min-height:44px;padding:0 16px;font-size:14px}
 .bar__call span{display:none}
 
 /* ---------- первый экран ---------- */
 .hero{position:relative;isolation:isolate;min-height:min(840px,calc(100svh - 104px));display:flex;align-items:flex-end;color:var(--on-dark);background:var(--black);overflow:hidden}
 .hero__img{position:absolute;inset:0;z-index:-2}
-.hero__img img{width:100%;height:100%;object-fit:cover;object-position:86% 40%;animation:drift 26s ease-in-out infinite alternate;transform-origin:72% 40%}
-@keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.09)}}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(10,10,11,.98) 0%,rgba(10,10,11,.9) 32%,rgba(10,10,11,.4) 64%,rgba(10,10,11,.15) 100%)}
-.hero__in{width:100%;padding-top:110px;padding-bottom:34px}
+.hero__img img{width:100%;height:100%;object-fit:cover;object-position:86% 40%}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(10,10,11,.98) 0%,rgba(10,10,11,.95) 48%,rgba(10,10,11,.74) 72%,rgba(10,10,11,.3) 100%)}
+.hero__in{width:100%;padding-top:112px;padding-bottom:32px}
 .hero .eyebrow{display:block}
 .hero__title{margin-top:16px;font:800 clamp(38px,10.4vw,108px)/1 var(--f-display);letter-spacing:-.01em;text-transform:uppercase;max-width:12ch}
 .hero__title .gold-text{display:inline-block;padding-bottom:.06em}
 .hero .swoosh{margin-top:20px}
-.hero__lead{margin-top:18px;max-width:36ch;font-size:clamp(17px,2vw,20px);color:var(--on-dark-2)}
+.hero__lead{margin-top:16px;max-width:36ch;font-size:18px;color:#D9D3C7}
 .hero__lead strong{color:var(--on-dark);font-weight:600}
-.hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .hero__cta .btn{flex:1 1 220px}
-.hero__meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:22px;font-size:15px;color:var(--on-dark-2)}
+.hero__meta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:24px;font-size:14px;color:var(--on-dark-2)}
 .hero__meta span{display:inline-flex;align-items:center;gap:8px}
 .hero__meta svg{width:17px;height:17px;color:var(--gold)}
-.rating{display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:var(--on-dark)}
-.rating b{font:800 20px/1 var(--f-display)}
+.rating{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--on-dark)}
+.rating b{font:800 22px/1 var(--f-display)}
 .stars{display:flex;gap:2px;color:var(--gold)}
 .stars svg{width:15px;height:15px}
-.tag{position:absolute;right:12px;bottom:12px;z-index:2;padding:4px 10px;border-radius:999px;background:rgba(10,10,11,.6);color:rgba(244,240,232,.8);font:500 11px/1.2 var(--f-body);letter-spacing:.02em;pointer-events:none}
+.tag{position:absolute;right:12px;bottom:12px;z-index:2;padding:4px 12px;border-radius:999px;background:rgba(10,10,11,.78);color:var(--on-dark);font:500 12px/1.3 var(--f-body);letter-spacing:.02em;pointer-events:none}
 .hero .tag{top:14px;bottom:auto}
 
 /* ---------- бегущая строка ---------- */
-.ticker{background:var(--black);color:var(--on-dark-2);overflow:hidden;border-block:1px solid var(--line-dark)}
-.ticker__track{display:flex;width:max-content;animation:tick 48s linear infinite}
+.ticker{position:relative;background:var(--black);color:var(--on-dark-2);overflow:hidden;border-block:1px solid var(--line-dark)}
+.ticker__track{display:flex;width:max-content;animation:tick 48s linear infinite;animation-play-state:paused}
+.ticker.is-on .ticker__track{animation-play-state:running}
+.ticker__pause{position:absolute;right:8px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:999px;background:var(--black);color:var(--gold);box-shadow:0 0 0 1px var(--line-dark),-24px 0 24px 8px var(--black);cursor:pointer}
+.ticker__pause svg{width:16px;height:16px}
+.ticker__pause .i-play{display:none}
+.ticker.is-paused .ticker__pause .i-play{display:block}
+.ticker.is-paused .ticker__pause .i-pause{display:none}
 .ticker ul{display:flex;align-items:center;flex:none}
-.ticker li{display:flex;align-items:center;gap:26px;padding:17px 0 17px 26px;font:500 14px/1 var(--f-display);text-transform:uppercase;letter-spacing:.22em;white-space:nowrap}
+.ticker li{display:flex;align-items:center;gap:24px;padding:17px 0 17px 24px;font:500 14px/1 var(--f-display);text-transform:uppercase;letter-spacing:.22em;white-space:nowrap}
 .ticker li::after{content:"";width:6px;height:6px;background:var(--gold);transform:rotate(45deg)}
 @keyframes tick{to{transform:translateX(-50%)}}
 
@@ -125,28 +136,28 @@ ul,ol{padding:0;list-style:none}
 .h2{margin-top:16px;font:800 clamp(32px,5.6vw,60px)/1.05 var(--f-display);letter-spacing:-.025em}
 .h2 .accent{color:var(--bronze)}
 .on-dark .h2 .accent{background:var(--grad-gold);-webkit-background-clip:text;background-clip:text;color:transparent}
-.h2 + .swoosh{margin-top:22px;width:min(320px,60%)}
+.h2 + .swoosh{margin-top:24px;width:min(320px,60%)}
 .sec__lead{margin-top:16px;max-width:52ch;color:var(--text-2);font-size:18px}
 .on-dark{background:var(--black);color:var(--on-dark)}
 .on-dark .sec__lead{color:var(--on-dark-2)}
 
 /* ---------- плитки услуг с ценами ---------- */
-.bento{display:grid;gap:14px;margin-top:44px}
+.bento{display:grid;gap:16px;margin-top:44px}
 .tile{position:relative;display:flex;flex-direction:column;border-radius:var(--r);overflow:hidden;background:var(--white);box-shadow:0 1px 0 rgba(0,0,0,.03),0 24px 50px -34px rgba(0,0,0,.35)}
 .tile__media{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--black)}
 .tile__media img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
 .tile:hover .tile__media img{transform:scale(1.045)}
-.tile__body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1;min-width:0}
+.tile__body{padding:24px 24px 24px;display:flex;flex-direction:column;flex:1;min-width:0}
 .tile__top{display:flex;align-items:baseline;justify-content:space-between;gap:8px 12px;flex-wrap:wrap}
 .tile h3{font:800 clamp(22px,2.8vw,28px)/1.1 var(--f-display);letter-spacing:-.02em}
-.from{font:600 13px/1 var(--f-display);letter-spacing:.14em;text-transform:uppercase;color:var(--bronze);white-space:nowrap}
+.from{font:600 12px/1 var(--f-display);letter-spacing:.14em;text-transform:uppercase;color:var(--bronze);white-space:nowrap}
 .plist{margin-top:16px;display:grid}
-.prow{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px solid var(--line-light);font-size:16px}
+.prow{display:flex;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px solid var(--line-light);font-size:16px}
 .prow:last-child{border-bottom:0}
 .prow__name{flex:1 1 auto}
-.prow__val{font:700 16.5px/1.2 var(--f-display);white-space:nowrap}
-.prow__val small{font:400 13px var(--f-body);color:var(--text-2);margin-right:3px}
-.proof{margin-top:16px;padding:13px 15px;border-radius:var(--r-s);background:var(--ivory);border-left:2px solid var(--gold);color:var(--text-2);font-size:14.5px;line-height:1.5}
+.prow__val{font:700 16px/1.2 var(--f-display);white-space:nowrap}
+.prow__val small{font:400 14px var(--f-body);color:var(--text-2);margin-right:4px}
+.proof{margin-top:16px;padding:13px 15px;border-radius:var(--r-s);background:var(--ivory);border-left:2px solid var(--gold);color:var(--text-2);font-size:14px;line-height:1.5}
 .proof strong{color:var(--text);font:800 16px var(--f-display)}
 .proof a{color:inherit}
 .tile--dark{background:var(--graphite);color:var(--on-dark)}
@@ -155,87 +166,88 @@ ul,ol{padding:0;list-style:none}
 .tile--dark .prow__val small{color:var(--on-dark-2)}
 .art{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--graphite-2)}
 .art svg{position:absolute;inset:0;width:100%;height:100%}
-.prices-note{margin-top:18px;display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--text-2);max-width:70ch}
+.prices-note{margin-top:16px;display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--text-2);max-width:70ch}
 .prices-note svg{width:18px;height:18px;flex:none;margin-top:2px;color:var(--bronze)}
 
 /* ---------- марки ---------- */
-.makes-h{margin-top:64px;font:800 clamp(22px,3vw,30px)/1.1 var(--f-display);letter-spacing:-.015em}
-.makes{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.makes li{padding:12px 20px;border-radius:999px;background:var(--white);box-shadow:inset 0 0 0 1px var(--line-light);font:600 15px/1 var(--f-display);letter-spacing:.02em}
-.makes__note{margin-top:16px;color:var(--text-2);font-size:15px;max-width:60ch}
+.makes-h{margin-top:64px;font:800 clamp(22px,3vw,28px)/1.1 var(--f-display);letter-spacing:-.015em}
+.makes{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.makes li{padding:12px 20px;border-radius:999px;background:var(--white);box-shadow:inset 0 0 0 1px var(--line-light);font:600 14px/1 var(--f-display);letter-spacing:.02em}
+.makes__note{margin-top:16px;color:var(--text-2);font-size:14px;max-width:60ch}
 
 /* ---------- отзывы ---------- */
 .proofsec{position:relative;overflow:hidden}
 .gear-mark{position:absolute;pointer-events:none;color:var(--gold);opacity:.07}
 .proofsec .gear-mark{right:-90px;top:40px;width:min(560px,90vw);height:auto}
-.score{display:flex;align-items:flex-end;gap:18px;margin-top:26px;flex-wrap:wrap}
+.score{display:flex;align-items:flex-end;gap:16px;margin-top:24px;flex-wrap:wrap}
 .score__val{font:800 clamp(92px,17vw,160px)/.82 var(--f-display);letter-spacing:-.04em}
 .score .stars svg{width:26px;height:26px}
 .score__meta{font-size:16px;color:var(--on-dark-2);margin-top:12px}
 .score__meta b{color:var(--on-dark);font-weight:600}
 .aspects{position:relative;display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:40px}
-.aspect{padding:18px 16px 16px;border-radius:var(--r-s);background:var(--graphite);box-shadow:inset 0 0 0 1px var(--line-dark)}
+.aspect{padding:16px 16px 16px;border-radius:var(--r-s);background:var(--graphite);box-shadow:inset 0 0 0 1px var(--line-dark)}
 .aspect__pct{font:800 clamp(32px,6vw,48px)/1 var(--f-display);letter-spacing:-.03em}
-.aspect__name{display:block;margin-top:8px;font:600 15px/1.25 var(--f-display)}
-.aspect__n{display:block;margin-top:3px;font-size:13.5px;color:var(--on-dark-2)}
-.aspect__bar{display:block;height:3px;margin-top:14px;border-radius:9px;background:rgba(244,240,232,.1);overflow:hidden}
+.aspect__name{display:block;margin-top:8px;font:600 16px/1.25 var(--f-display)}
+.aspect__n{display:block;margin-top:4px;font-size:14px;color:var(--on-dark-2)}
+.aspect__bar{display:block;height:3px;margin-top:16px;border-radius:999px;background:rgba(244,240,232,.1);overflow:hidden}
 .aspect__bar i{display:block;height:100%;width:var(--v);background:var(--grad-gold);border-radius:inherit}
 .aspect--hot{background:var(--grad-gold);color:var(--black);box-shadow:none}
-.aspect--hot .aspect__n{color:rgba(10,10,11,.7)}
+.aspect--hot .aspect__n{color:rgba(10,10,11,.86)}
 .aspect--hot .aspect__bar{background:rgba(10,10,11,.15)}
 .aspect--hot .aspect__bar i{background:var(--black)}
-.proof-cta{position:relative;margin-top:32px;display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
-.fine{font-size:13.5px;color:var(--on-dark-2);max-width:60ch}
+.proof-cta{position:relative;margin-top:32px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center}
+.fine{font-size:14px;color:var(--on-dark-2);max-width:60ch}
 .fine a{color:inherit}
 
 /* ---------- запись ---------- */
-.steps{display:grid;gap:14px;margin-top:44px;counter-reset:s}
-.step{position:relative;padding:26px 22px 24px;border-radius:var(--r);background:var(--white);box-shadow:0 24px 50px -36px rgba(0,0,0,.4)}
+.steps{display:grid;gap:16px;margin-top:44px;counter-reset:s}
+.step{position:relative;padding:24px 24px 24px;border-radius:var(--r);background:var(--white);box-shadow:0 24px 50px -36px rgba(0,0,0,.4)}
 .step::before{counter-increment:s;content:"0" counter(s);display:block;font:200 60px/.9 var(--f-display);letter-spacing:-.02em;color:var(--gold-lo)}
-.step strong{display:block;margin-top:16px;font:800 21px/1.15 var(--f-display);letter-spacing:-.015em}
+.step strong{display:block;margin-top:16px;font:800 22px/1.15 var(--f-display);letter-spacing:-.015em}
 .step p{margin-top:8px;color:var(--text-2)}
 .step a{color:var(--text);font-weight:600}
-.phototip{position:relative;display:grid;gap:18px;margin-top:14px;padding:28px 24px;border-radius:var(--r);background:var(--black);color:var(--on-dark);overflow:hidden;box-shadow:inset 0 0 0 1px var(--line-dark)}
-.phototip p{position:relative;font:700 clamp(20px,2.8vw,28px)/1.25 var(--f-display);letter-spacing:-.015em;max-width:28ch}
+.phototip{position:relative;display:grid;gap:16px;margin-top:16px;padding:28px 24px;border-radius:var(--r);background:var(--black);color:var(--on-dark);overflow:hidden;box-shadow:inset 0 0 0 1px var(--line-dark)}
+.phototip p{position:relative;font:700 clamp(22px,2.8vw,28px)/1.25 var(--f-display);letter-spacing:-.015em;max-width:28ch}
 .phototip .btn{position:relative;justify-self:start}
 .phototip .gear-mark{right:-60px;top:50%;width:220px;height:auto;transform:translateY(-50%);opacity:.12}
 
 /* ---------- все работы, оплата ---------- */
 .wlist{display:grid;gap:12px;margin-top:40px}
 .wgroup{padding:20px;border-radius:var(--r-s);background:var(--white);box-shadow:inset 0 0 0 1px var(--line-light)}
-.wgroup dt{display:flex;align-items:center;gap:10px;font:700 17px/1.2 var(--f-display);letter-spacing:-.01em}
+.wgroup dt{display:flex;align-items:center;gap:12px;font:700 16px/1.2 var(--f-display);letter-spacing:-.01em}
 .wgroup dt::before{content:"";width:7px;height:7px;flex:none;background:var(--gold);transform:rotate(45deg)}
-.wgroup dd{margin-top:8px;color:var(--text-2);font-size:15.5px}
+.wgroup dd{margin-top:8px;color:var(--text-2);font-size:16px}
 .paycols{display:grid;gap:28px;margin-top:40px}
-.paycols h3{font:800 19px/1 var(--f-display)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.chips li{padding:10px 16px;border-radius:999px;background:var(--white);box-shadow:inset 0 0 0 1px var(--line-light);font-weight:500;font-size:15px}
-.pay__note{margin-top:12px;color:var(--text-2);font-size:15px}
+.paycols h3{font:800 18px/1 var(--f-display)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips li{padding:12px 16px;border-radius:999px;background:var(--white);box-shadow:inset 0 0 0 1px var(--line-light);font-weight:500;font-size:14px}
+.pay__note{margin-top:12px;color:var(--text-2);font-size:14px}
 
 /* ---------- контакты ---------- */
 .contacts{position:relative;overflow:hidden}
 .contacts .gear-mark{right:-120px;bottom:-140px;width:min(620px,110vw);height:auto;opacity:.08}
 .contacts__grid{position:relative;z-index:1;display:grid;gap:36px}
-.contacts__logo{width:236px;height:auto;margin-bottom:34px}
-.addr{margin-top:18px;font:800 clamp(28px,4.6vw,50px)/1.08 var(--f-display);letter-spacing:-.025em}
-.addr span{display:block;margin-top:10px;font:300 clamp(15px,1.8vw,18px)/1.2 var(--f-display);letter-spacing:.3em;text-transform:lowercase;color:var(--gold)}
+.contacts__logo{width:236px;height:auto;margin-bottom:32px}
+.addr{margin-top:16px;font:800 clamp(28px,4.6vw,50px)/1.08 var(--f-display);letter-spacing:-.025em}
+.addr span{display:block;margin-top:12px;font:300 16px/1.2 var(--f-display);letter-spacing:.3em;text-transform:lowercase;color:var(--gold)}
 .facts{display:grid;gap:12px;margin-top:28px}
-.facts li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px;color:var(--on-dark-2)}
+.facts li{display:flex;gap:12px;align-items:flex-start;font-size:16px;color:var(--on-dark-2)}
 .facts strong{color:var(--on-dark);font-weight:600}
 .facts svg{width:21px;height:21px;flex:none;margin-top:2px;color:var(--gold)}
 .actions{display:grid;gap:12px;align-content:end}
-.actions .btn{justify-content:space-between;min-height:64px;padding:0 26px;font-size:17px}
+.actions .btn{justify-content:space-between;min-height:64px;padding:0 24px;font-size:16px}
 
 /* ---------- подвал ---------- */
-.foot{background:var(--black);color:var(--on-dark-2);padding:44px 0 50px;font-size:14px;border-top:1px solid var(--line-dark)}
-.foot img{width:118px;height:auto;margin-bottom:22px}
+.foot{background:var(--black);color:var(--on-dark-2);padding:44px 0 48px;font-size:14px;border-top:1px solid var(--line-dark)}
+.foot img{width:118px;height:auto;margin-bottom:24px}
+.foot p{max-width:70ch}
 .foot p+p{margin-top:8px}
 .foot b{color:var(--on-dark);font-weight:600}
 
 /* ---------- нижняя панель на телефоне ---------- */
-.dock{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(10,10,11,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line-dark);transition:transform .25s ease}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:12px;padding:12px 12px calc(12px + env(safe-area-inset-bottom));background:rgba(10,10,11,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line-dark);transition:transform .25s ease}
 .dock.is-off{transform:translateY(110%)}
-.dock .btn{flex:1;min-height:54px;padding:0 14px}
+.dock .btn{flex:1;min-height:54px;padding:0 16px}
 .dock .btn--gold{flex:1.35}
 
 @media (min-width:560px){
@@ -247,8 +259,8 @@ ul,ol{padding:0;list-style:none}
   .tile--body,.tile--rep{grid-column:span 6}
   .tile--to,.tile--diag{grid-column:span 3}
   .steps{grid-template-columns:repeat(3,1fr)}
-  .phototip{grid-template-columns:1fr auto;align-items:center;padding:34px 36px}
-  .phototip .btn{justify-self:end;margin-right:70px}
+  .phototip{grid-template-columns:1fr auto;align-items:center;padding:32px 36px}
+  .phototip .btn{justify-self:end;margin-right:72px}
   .paycols{grid-template-columns:1fr 1fr}
   .bar__call span{display:inline}
   .logo img{width:132px}
@@ -257,10 +269,10 @@ ul,ol{padding:0;list-style:none}
   body{--dock-h:0px}
   .dock{display:none}
   .nav{display:flex}
-  .bar__call{margin-left:6px}
-  .hero::before{background:linear-gradient(to top,rgba(10,10,11,.96) 0%,rgba(10,10,11,.55) 36%,rgba(10,10,11,.1) 70%),linear-gradient(90deg,rgba(10,10,11,.85) 0%,rgba(10,10,11,.4) 44%,rgba(10,10,11,0) 70%)}
+  .bar__call{margin-left:8px}
+  .hero::before{background:linear-gradient(to top,rgba(10,10,11,.96) 0%,rgba(10,10,11,.6) 36%,rgba(10,10,11,.12) 70%),linear-gradient(90deg,rgba(10,10,11,.96) 0%,rgba(10,10,11,.9) 36%,rgba(10,10,11,.38) 58%,rgba(10,10,11,0) 74%)}
   .hero__img img{object-position:60% 40%}
-  .hero__in{padding-bottom:58px}
+  .hero__in{padding-bottom:56px}
   .hero__cta .btn{flex:0 0 auto}
   .bento{grid-template-columns:repeat(12,1fr)}
   .tile--body{grid-column:span 7;grid-row:span 2}
@@ -280,12 +292,13 @@ ul,ol{padding:0;list-style:none}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+@media (min-width:960px){.hero .eyebrow{display:inline-block;padding:8px 16px;border-radius:999px;background:rgba(10,10,11,.72)}}
 </style>
 </head>
 <body>
 <a class="skip" href="#prices">Перейти к ценам</a>
 
-<p class="tape" role="note">Черновик сайта для ArusService · не официальный сайт</p>
+<aside class="tape" aria-label="Черновик">Черновик для ArusService · не официальный сайт</aside>
 
 <header class="bar">
   <div class="wrap bar__in">
@@ -319,11 +332,12 @@ ul,ol{padding:0;list-style:none}
   </div>
 </section>
 
-<div class="ticker" aria-hidden="true">
-  <div class="ticker__track">
+<div class="ticker">
+  <div class="ticker__track" aria-hidden="true">
     <ul><li>Кузовной ремонт</li><li>Покраска</li><li>Стапель</li><li>Сварка</li><li>Плановое ТО</li><li>Диагностика</li><li>Ходовая</li><li>Тормоза</li><li>ГРМ</li><li>Двигатель</li></ul>
     <ul><li>Кузовной ремонт</li><li>Покраска</li><li>Стапель</li><li>Сварка</li><li>Плановое ТО</li><li>Диагностика</li><li>Ходовая</li><li>Тормоза</li><li>ГРМ</li><li>Двигатель</li></ul>
   </div>
+  <button class="ticker__pause" type="button" aria-label="Остановить бегущую строку"><svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M4 2h3v12H4zM9 2h3v12H9z"/></svg><svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M4 2l10 6-10 6z"/></svg></button>
 </div>
 
 <main id="main">
@@ -481,7 +495,7 @@ ul,ol{padding:0;list-style:none}
       <div class="phototip">
         <svg class="gear-mark" viewBox="-20 -125 145 250" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0.0,-90.0 9.3,-89.5 16.8,-112.8 33.8,-108.9 30.4,-84.7 39.0,-81.1 39.0,-81.1 47.3,-76.6 64.0,-94.3 77.7,-83.4 64.2,-63.1 70.4,-56.1 70.4,-56.1 75.8,-48.5 98.6,-57.2 106.2,-41.4 85.2,-29.0 87.7,-20.0 87.7,-20.0 89.3,-10.8 113.7,-8.7 113.7,8.7 89.3,10.8 87.7,20.0 87.7,20.0 85.2,29.0 106.2,41.4 98.6,57.2 75.8,48.5 70.4,56.1 70.4,56.1 64.2,63.1 77.7,83.4 64.0,94.3 47.3,76.6 39.0,81.1 39.0,81.1 30.4,84.7 33.8,108.9 16.8,112.8 9.3,89.5 0.0,90.0 L0.0,70.0 7.3,69.6 14.6,68.5 21.6,66.6 28.5,63.9 35.0,60.6 41.1,56.6 46.8,52.0 52.0,46.8 56.6,41.1 60.6,35.0 63.9,28.5 66.6,21.6 68.5,14.6 69.6,7.3 70.0,0.0 69.6,-7.3 68.5,-14.6 66.6,-21.6 63.9,-28.5 60.6,-35.0 56.6,-41.1 52.0,-46.8 46.8,-52.0 41.1,-56.6 35.0,-60.6 28.5,-63.9 21.6,-66.6 14.6,-68.5 7.3,-69.6 0.0,-70.0 Z"/></svg>
         <p>Вмятину или скол проще показать, чем описать: напишите в&nbsp;Telegram и&nbsp;приложите фото.</p>
-        <a class="btn btn--gold" href="https://t.me/ArusService"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11l6.5 2.4L12 20l3.2-4.3"/><path d="m9.5 13.4 6-5.4"/><path d="M21 4l-5.8 11.7"/></svg>Отправить фото</a>
+        <a class="btn btn--ivory" href="https://t.me/ArusService"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11l6.5 2.4L12 20l3.2-4.3"/><path d="m9.5 13.4 6-5.4"/><path d="M21 4l-5.8 11.7"/></svg>Отправить фото</a>
       </div>
     </div>
   </section>
@@ -518,7 +532,7 @@ ul,ol{padding:0;list-style:none}
     <div class="wrap contacts__grid">
       <div>
         <img class="contacts__logo" src="img/logo.webp" width="236" height="90" alt="ArusService, авто сервис" loading="lazy">
-        <span class="kicker" id="contacts-h">как добраться</span>
+        <h2 class="kicker" id="contacts-h">как добраться</h2>
         <p class="addr">1-я ул. Измайловского Зверинца,&nbsp;8 <span>этаж 8 · москва</span></p>
         <ul class="facts">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><strong>470&nbsp;м от&nbsp;метро «Соколиная Гора»</strong></span></li>
@@ -553,6 +567,16 @@ ul,ol{padding:0;list-style:none}
 (function(){var d=document.querySelector('.dock'),c=document.querySelector('.hero__cta');
 if(!d||!c||!('IntersectionObserver' in window))return;
 new IntersectionObserver(function(e){d.classList.toggle('is-off',e[0].isIntersecting)}).observe(c);})();
+(function(){var t=document.querySelector('.ticker'),b=t&&t.querySelector('.ticker__pause');if(!t||!b)return;
+var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function start(){if(!calm&&!t.classList.contains('is-paused'))t.classList.add('is-on');}
+['scroll','pointerdown','keydown'].forEach(function(ev){addEventListener(ev,start,{once:true,passive:true});});
+b.addEventListener('click',function(){var p=t.classList.toggle('is-paused');t.classList.toggle('is-on',!p&&!calm);
+b.setAttribute('aria-label',p?'Запустить бегущую строку':'Остановить бегущую строку');});})();
+(function(){var links=[].slice.call(document.querySelectorAll('.nav a'));if(!links.length||!('IntersectionObserver' in window))return;
+var on={};var io=new IntersectionObserver(function(es){es.forEach(function(e){on[e.target.id]=e.isIntersecting;});
+links.forEach(function(l){if(on[l.getAttribute('href').slice(1)])l.setAttribute('aria-current','true');else l.removeAttribute('aria-current');});},{rootMargin:'-45% 0px -50% 0px'});
+links.forEach(function(l){var el=document.getElementById(l.getAttribute('href').slice(1));if(el)io.observe(el);});})();
 </script>
 </body>
 </html>
